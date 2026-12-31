@@ -1,4 +1,4 @@
-# Jaime Canales
+# Jaime Canales Marín
 
 [![English](https://img.shields.io/badge/English-11566a?style=for-the-badge)](README.md)&nbsp;&nbsp;[![Español](https://img.shields.io/badge/Espa%C3%B1ol-9aa5ad?style=for-the-badge)](README.es.md)
 
